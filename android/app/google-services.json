@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545637413952",
+    "project_id": "hany-70116",
+    "storage_bucket": "hany-70116.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545637413952:android:af42648feb5e7514609ba5",
+        "android_client_info": {
+          "package_name": "com.coachhany.coach_hany_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiNcMThnaYbMFTfAK7SqKiLmVUdNA6qHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
